@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <STYLE>
+        body{
+            background-color: #070625;
+        }
+        header{
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            justify-content: end;
+            align-items: center;
+            margin-right: 50px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            padding-bottom: 20px;
+        }
+        header span{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 20px;
+            margin-right: 750px;
+            
+        }
+        .tekstter{
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: 380;
+            margin-left: 850px;
+            margin-top: -430px;
+        }
+        .tekstter h1{
+            font-size: 55px;
+        }
+        .tekstter h2{
+            font-size: 13px;
+            color: rgb(135, 134, 134);
+        }
+        .tekstter a{
+          color: rgb(179, 177, 177)  
+        }
+        .button1{
+            background-color: #070625;
+            border: 0.5px solid white;
+            width: 320px;
+            display: flex;
+            justify-content: start;
+            align-items: start;
+            margin-top: 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .button1:hover{
+            transform: scale(0.98);
+            box-shadow: 0 0 15px rgba(227, 224, 224, 0.3);
+            background-color: #6D2ED5;
+            border: 0.5px solid #6D2ED5;
+            color: white;
+        }
+        .button1 h2{
+            display: flex;
+            margin-top: 18px;
+            margin-left: 25px;
+        }
+        .button1 h1{
+            font-size: 15px;
+            display: flex;
+            margin-left: 30px;
+            margin-top: 15px;
+        }
+
+        .button2{
+            background-color: #070625;
+            border: 0.5px solid white;
+            width: 320px;
+            display: flex;
+            justify-content: start;
+            align-items: start;
+            margin-top: 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .button2:hover{
+            transform: scale(0.98);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+            background-color: #6D2ED5;
+            border: 0.5px solid #6D2ED5;
+        }
+        .button2 h2{
+            display: flex;
+            margin-top: 18px;
+            margin-left: 25px;
+        }
+        .button2 h1{
+            font-size: 15px;
+            display: flex;
+            margin-left: 23px;
+            margin-top: 15px;
+
+        }
+
+        .button3{
+            background-color: #070625;
+            border: 0.5px solid white;
+            width: 320px;
+            display: flex;
+            justify-content: start;
+            align-items: start;
+            margin-top: 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .button3:hover{
+            transform: scale(0.98);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+            background-color: #6D2ED5;
+            border: 0.5px solid #6D2ED5;
+        }
+        .button3 h2{
+            display: flex;
+            margin-top: 18px;
+            margin-left: 25px;
+        }
+        .button3 h1{
+            font-size: 15px;
+            display: flex;
+            margin-left: 23px;
+            margin-top: 15px;
+
+        }
+        .boxtar{
+            color: white;
+            display: flex;
+            flex-direction: row;
+            gap: 40px;
+            justify-content: center;
+            align-items: center;
+            margin-top: 70px;
+        }
+        .box1{
+            border: 0.5px solid white;
+            width: 280px;
+            border-radius: 4px;
+        }
+        .box1 p{
+            font-size: 11px;
+            color: rgb(130, 129, 129);
+            font-weight: 500;
+            margin-left: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .box1 h1{
+            margin-left: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+        }
+
+        .box2{
+            border: 0.5px solid white;
+            width: 280px;
+            border-radius: 4px;
+        }
+        .box2 p{
+            font-size: 11px;
+            color: rgb(130, 129, 129);
+            font-weight: 500;
+            margin-left: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .box2 h1{
+            margin-left: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+        }
+
+        .box3{
+            border: 0.5px solid white;
+            width: 280px;
+            border-radius: 4px;
+        }
+        .box3 p{
+            font-size: 11px;
+            color: rgb(130, 129, 129);
+            font-weight: 500;
+            margin-left: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .box3 h1{
+            margin-left: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+        }
+
+        .box4{
+            border: 0.5px solid white;
+            width: 280px;
+            border-radius: 4px;
+        }
+        .box4 p{
+            font-size: 11px;
+            color: rgb(130, 129, 129);
+            font-weight: 500;
+            margin-left: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .box4 h1{
+            margin-left: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+        }
+    </STYLE>
+</head>
+<body>
+    <header>
+        <SPAN>THE PLANETS</SPAN>
+        <p>MERCURY</p>
+        <p>VENUS</p>
+        <P>EARTH</P>
+        <P>MARS</P>
+        <P>JUPITER</P>
+        <P>SATURN</P>
+        <P>URANUS</P>
+        <P>NEPTUNE</P>
+    </header>
+
+    <div class="container">
+        <img src="photo.png" style="height: 350px; margin-left: 250px; margin-top: 100px;">
+    </div>
+    <div class="tekstter">
+        <h1>EARTH</h1>
+        <p>Third planet from the Sun and the only known<br>
+        planet to harbor life.About 29.2% of Earth's<br>
+        surface is land with remaining 70.8% is<br>
+        covered with water.Earth's distance from the<br>
+        Sun.physical properties and geological history<br>
+        have allowed life to evolve anf thrive</p>
+
+        <h2>Source:<a href="https://science.nasa.gov/earth/facts/">Earth</a></h2>
+
+
+        <DIV class="buttondar">
+
+        <div class="button1">
+            <h2>01</h2>
+            <h1>OVERVIEW</h1>
+        </div>
+
+        <div class="button2">
+            <h2>02</h2>
+            <h1>INTERNAL STRUCTURE</h1>
+        </div>
+
+        <div class="button3">
+            <h2>03</h2>
+            <h1>SURFACE GEOLOGY</h1>
+        </div>
+    </DIV>
+
+    </div>
+
+    <div class="boxtar">
+        <div class="box1">
+            <p>ROTATION TIME</p>
+            <h1>0.99 DAYS</h1>
+        </div>
+
+        <div class="box2">
+            <p>REVOLUTION TIME</p>
+            <h1>365.26 DAYS</h1>
+        </div>
+
+        <div class="box3">
+            <p>RADIUS</p>
+            <h1>6,371 KM</h1>
+        </div>
+
+        <div class="box4">
+            <p>AVERAGE TEMP.</p>
+            <h1>16°C</h1>
+        </div>
+    </div>
+
+
+
+</body>
+</html>
